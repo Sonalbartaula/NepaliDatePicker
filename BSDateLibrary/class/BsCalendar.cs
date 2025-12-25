@@ -1062,9 +1062,9 @@ namespace BSDateLibrary
             _tableDate.Rows.Add( new object[]{"2082/05/01",new DateTime(2025,08,17),31,5,2082,"2082/05/31",new DateTime(2025,09,16)} );
             _tableDate.Rows.Add( new object[]{"2082/06/01",new DateTime(2025,09,17),30,6,2082,"2082/06/30",new DateTime(2025,10,16)} );
             _tableDate.Rows.Add( new object[]{"2082/07/01",new DateTime(2025,10,17),30,7,2082,"2082/07/30",new DateTime(2025,11,15)} );
-            _tableDate.Rows.Add( new object[]{"2082/08/01",new DateTime(2025,11,16),30,8,2082,"2082/08/30",new DateTime(2025,12,15)} );
-            _tableDate.Rows.Add( new object[]{"2082/09/01",new DateTime(2025,12,16),29,9,2082,"2082/09/29",new DateTime(2026,01,13)} );
-            _tableDate.Rows.Add( new object[]{"2082/10/01",new DateTime(2026,01,14),30,10,2082,"2082/10/30",new DateTime(2026,02,12)} );
+            _tableDate.Rows.Add( new object[]{"2082/08/01",new DateTime(2025,11,15),30,8,2082,"2082/08/29",new DateTime(2025,12,15)} );
+            _tableDate.Rows.Add( new object[]{"2082/09/01",new DateTime(2025,12,16),29,9,2082,"2082/09/30",new DateTime(2026,01,14)} );
+            _tableDate.Rows.Add( new object[]{"2082/10/01",new DateTime(2026,01,15),30,10,2082,"2082/10/29",new DateTime(2026,02,12)} );
             _tableDate.Rows.Add( new object[]{"2082/11/01",new DateTime(2026,02,13),30,11,2082,"2082/11/30",new DateTime(2026,03,14)} );
             _tableDate.Rows.Add( new object[]{"2082/12/01",new DateTime(2026,03,15),30,12,2082,"2082/12/30",new DateTime(2026,04,13)} );
             _tableDate.Rows.Add( new object[]{"2083/01/01",new DateTime(2026,04,14),31,1,2083,"2083/01/31",new DateTime(2026,05,14)} );

@@ -204,8 +204,20 @@ namespace BSDateLibrary
                     return "Error";
             }
         }
+        public static int GetDaysInMonth(int year, int month)
+        {
+            var row = BsCalender.TableDate.AsEnumerable()
+                .FirstOrDefault(r =>
+                    r.Field<int>("year") == year &&
+                    r.Field<int>("month") == month);
 
-       
+            if (row == null)
+                throw new Exception($"Invalid BS date: {year}/{month}");
+
+            return row.Field<int>("totDays");
+        }
+
+
 
         public string ToStringLong(bool inNepali=false)
         {

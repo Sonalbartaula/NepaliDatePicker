@@ -79,5 +79,10 @@ namespace NepaliDatePickerTest
             BsDate bsDate = new BsDate(bsDateString);
             txtADValue.Text = bsDate.EngDate.ToShortDateString();
         }
+
+        private void groupBox1_Enter(object sender, EventArgs e)
+        {
+
+        }
     }
 }
